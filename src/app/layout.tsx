@@ -11,7 +11,7 @@ const dmSans = DM_Sans({ subsets: ['latin'], variable: '--font-dm-sans', display
 const bebasNeue = Bebas_Neue({ subsets: ['latin'], variable: '--font-bebas', weight: '400', display: 'swap' })
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://claremont.life'),
+  metadataBase: new URL('https://www.claremont.life'),
   title: {
     default: 'claremont.life — Your guide to life in Claremont',
     template: '%s | claremont.life',
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     siteName: 'claremont.life',
     type: 'website',
     locale: 'en_US',
-    url: 'https://claremont.life',
+    url: 'https://www.claremont.life',
     images: [
       {
         url: '/hero-claremont-palms.webp',
