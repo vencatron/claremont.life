@@ -81,7 +81,7 @@ export async function generateMetadata({ params }: EventPageProps): Promise<Meta
 }
 
 function eventJsonLd(event: ClaremontEvent) {
-  const canonicalUrl = `https://claremont.life/events/${event.id}`
+  const canonicalUrl = `https://www.claremont.life/events/${event.id}`
 
   return {
     '@context': 'https://schema.org',
