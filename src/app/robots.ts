@@ -7,6 +7,6 @@ export default function robots(): MetadataRoute.Robots {
       allow: '/',
       disallow: '/api/',
     },
-    sitemap: 'https://claremont.life/sitemap.xml',
+    sitemap: 'https://www.claremont.life/sitemap.xml',
   }
 }
