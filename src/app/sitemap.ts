@@ -3,7 +3,7 @@ import { getUpcomingEvents } from '@/lib/data'
 
 export const revalidate = 3600
 
-const BASE_URL = 'https://claremont.life'
+const BASE_URL = 'https://www.claremont.life'
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const staticEntries: MetadataRoute.Sitemap = [
